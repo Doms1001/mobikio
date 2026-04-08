@@ -5,7 +5,7 @@ import 'package:mobi_kio/core/theme/app_colors.dart';
 import 'package:mobi_kio/core/theme/app_text_styles.dart';
 
 class SplashScreen extends StatefulWidget {
-  const SplashScreen({Key? key}) : super(key: key);
+  const SplashScreen({super.key});
 
   @override
   State<SplashScreen> createState() => _SplashScreenState();

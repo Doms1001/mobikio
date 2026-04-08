@@ -2,6 +2,7 @@ import 'package:get/get.dart';
 import 'package:mobi_kio/features/auth/models/user_model.dart';
 import 'package:mobi_kio/core/routes/app_routes.dart';
 import 'package:mobi_kio/services/mock/mock_data.dart';
+import 'package:flutter/material.dart';
 
 class AuthController extends GetxController {
   final isLoading = false.obs;
@@ -106,4 +107,4 @@ class AuthController extends GetxController {
   }
 }
 
-import 'package:flutter/material.dart';
+

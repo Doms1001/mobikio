@@ -18,8 +18,8 @@ class PrimaryButton extends StatelessWidget {
     this.isEnabled = true,
     this.width = double.infinity,
     this.height = 54,
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -67,8 +67,8 @@ class SecondaryButton extends StatelessWidget {
     this.isLoading = false,
     this.width = double.infinity,
     this.height = 54,
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -113,8 +113,8 @@ class IconButton2 extends StatelessWidget {
     this.backgroundColor = AppColors.lightGrey,
     this.iconColor = AppColors.black,
     this.size = 45,
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   Widget build(BuildContext context) {

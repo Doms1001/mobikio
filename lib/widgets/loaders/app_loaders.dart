@@ -8,8 +8,8 @@ class LoadingSpinner extends StatelessWidget {
   const LoadingSpinner({
     this.size = 50,
     this.color = AppColors.primary,
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -29,8 +29,8 @@ class FullScreenLoader extends StatelessWidget {
 
   const FullScreenLoader({
     this.message,
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -58,8 +58,8 @@ class ShimmerLoader extends StatefulWidget {
     required this.height,
     required this.width,
     this.borderRadius = 8,
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   State<ShimmerLoader> createState() => _ShimmerLoaderState();

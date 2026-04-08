@@ -19,8 +19,8 @@ class ConfirmationDialog extends StatelessWidget {
     this.cancelText = 'Cancel',
     required this.onConfirm,
     this.onCancel,
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -77,8 +77,8 @@ class InfoDialog extends StatelessWidget {
     required this.message,
     this.buttonText = 'OK',
     this.onPressed,
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   Widget build(BuildContext context) {

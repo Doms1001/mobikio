@@ -14,8 +14,8 @@ class FoodCard extends StatelessWidget {
     required this.food,
     required this.onTap,
     this.onAddToCart,
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -200,8 +200,8 @@ class CategoryCard extends StatelessWidget {
     required this.itemCount,
     required this.isSelected,
     required this.onTap,
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   Widget build(BuildContext context) {

@@ -9,7 +9,7 @@ import 'package:mobi_kio/widgets/buttons/app_buttons.dart';
 import 'package:mobi_kio/widgets/inputs/app_inputs.dart';
 
 class CheckoutScreen extends StatefulWidget {
-  const CheckoutScreen({Key? key}) : super(key: key);
+  const CheckoutScreen({super.key});
 
   @override
   State<CheckoutScreen> createState() => _CheckoutScreenState();

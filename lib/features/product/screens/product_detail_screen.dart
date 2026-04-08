@@ -9,7 +9,7 @@ import 'package:mobi_kio/widgets/buttons/app_buttons.dart';
 import 'package:mobi_kio/widgets/loaders/app_loaders.dart';
 
 class ProductDetailScreen extends StatefulWidget {
-  const ProductDetailScreen({Key? key}) : super(key: key);
+  const ProductDetailScreen({super.key});
 
   @override
   State<ProductDetailScreen> createState() => _ProductDetailScreenState();

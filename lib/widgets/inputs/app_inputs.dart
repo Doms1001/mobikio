@@ -28,8 +28,8 @@ class CustomTextField extends StatefulWidget {
     this.minLines = 1,
     this.prefixIcon,
     this.suffixIcon,
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   State<CustomTextField> createState() => _CustomTextFieldState();
@@ -108,8 +108,8 @@ class SearchTextField extends StatelessWidget {
     this.controller,
     this.hint = 'Search foods...',
     this.onChanged,
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   @override
   Widget build(BuildContext context) {
