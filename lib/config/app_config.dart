@@ -19,6 +19,9 @@ class AppConfig {
 
     // Auth controller (persistent)
     Get.put(AuthController());
+
+    // Home controller
+    Get.put(HomeController());
   }
 
   /// This method can be called when user logs in
