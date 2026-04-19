@@ -46,7 +46,8 @@ class MockData {
     FoodModel(
       id: 'food_1',
       name: 'Classic Burger',
-      description: 'Juicy beef patty with fresh lettuce, tomato, and special sauce',
+      description:
+          'Juicy beef patty with fresh lettuce, tomato, and special sauce',
       price: 8.99,
       discountedPrice: 7.49,
       imageUrl: 'assets/images/burgers/classic_burger.png',
@@ -55,7 +56,13 @@ class MockData {
       reviewCount: 234,
       preparationTime: 15,
       isAvailable: true,
-      ingredients: ['Beef Patty', 'Lettuce', 'Tomato', 'Onion', 'Special Sauce'],
+      ingredients: [
+        'Beef Patty',
+        'Lettuce',
+        'Tomato',
+        'Onion',
+        'Special Sauce',
+      ],
       allergyInfo: 'Contains: Gluten, Dairy',
       calories: 520,
     ),
@@ -71,14 +78,21 @@ class MockData {
       reviewCount: 189,
       preparationTime: 18,
       isAvailable: true,
-      ingredients: ['Double Beef', 'Cheddar Cheese', 'Bacon', 'Lettuce', 'Tomato'],
+      ingredients: [
+        'Double Beef',
+        'Cheddar Cheese',
+        'Bacon',
+        'Lettuce',
+        'Tomato',
+      ],
       allergyInfo: 'Contains: Gluten, Dairy, Dairy',
       calories: 680,
     ),
     FoodModel(
       id: 'food_3',
       name: 'Spicy Inferno',
-      description: 'Hot jalapenos, ghost pepper sauce, and crispy onions on beef',
+      description:
+          'Hot jalapenos, ghost pepper sauce, and crispy onions on beef',
       price: 9.99,
       discountedPrice: 8.49,
       imageUrl: 'assets/images/burgers/spicy_inferno.png',
@@ -103,7 +117,13 @@ class MockData {
       reviewCount: 98,
       preparationTime: 12,
       isAvailable: true,
-      ingredients: ['Veggie Patty', 'Lettuce', 'Tomato', 'Cucumber', 'Herb Mayo'],
+      ingredients: [
+        'Veggie Patty',
+        'Lettuce',
+        'Tomato',
+        'Cucumber',
+        'Herb Mayo',
+      ],
       allergyInfo: 'Contains: Gluten',
       calories: 380,
     ),
@@ -153,7 +173,13 @@ class MockData {
       reviewCount: 145,
       preparationTime: 20,
       isAvailable: true,
-      ingredients: ['Bell Peppers', 'Mushrooms', 'Onions', 'Olives', 'Mozzarella'],
+      ingredients: [
+        'Bell Peppers',
+        'Mushrooms',
+        'Onions',
+        'Olives',
+        'Mozzarella',
+      ],
       allergyInfo: 'Contains: Gluten, Dairy',
       calories: 580,
     ),
@@ -162,7 +188,8 @@ class MockData {
     FoodModel(
       id: 'food_8',
       name: 'Caesar Salad',
-      description: 'Crisp romaine, parmesan, croutons, and creamy caesar dressing',
+      description:
+          'Crisp romaine, parmesan, croutons, and creamy caesar dressing',
       price: 7.99,
       discountedPrice: null,
       imageUrl: 'assets/images/salads/caesar.png',
@@ -187,7 +214,13 @@ class MockData {
       reviewCount: 178,
       preparationTime: 10,
       isAvailable: true,
-      ingredients: ['Cherry Tomatoes', 'Cucumber', 'Feta', 'Olives', 'Red Onion'],
+      ingredients: [
+        'Cherry Tomatoes',
+        'Cucumber',
+        'Feta',
+        'Olives',
+        'Red Onion',
+      ],
       allergyInfo: 'Contains: Dairy',
       calories: 320,
     ),
@@ -275,22 +308,24 @@ class MockData {
   static List<FoodModel> searchFoods(String query) {
     if (query.isEmpty) return allFoods;
     return allFoods
-        .where((food) =>
-            food.name.toLowerCase().contains(query.toLowerCase()) ||
-            food.description.toLowerCase().contains(query.toLowerCase()))
+        .where(
+          (food) =>
+              food.name.toLowerCase().contains(query.toLowerCase()) ||
+              food.description.toLowerCase().contains(query.toLowerCase()),
+        )
         .toList();
   }
 
   // Simulated User
   static UserModel currentUser = UserModel(
     id: 'user_1',
-    name: 'John Doe',
-    email: 'john.doe@example.com',
-    phone: '+44 7964 123456',
+    name: 'Mang Juan',
+    email: 'mang.juan@example.com',
+    phone: '+63 912 345 6789',
     profileImageUrl: 'assets/images/profile/user.png',
-    address: '123 Main Street',
-    city: 'London',
-    postalCode: 'SW1A 1AA',
+    address: '123 Sampaguita Street',
+    city: 'Binan',
+    postalCode: '4024',
     isVerified: true,
   );
 
@@ -307,11 +342,7 @@ class MockData {
             quantity: 2,
             specialInstructions: ['No onions'],
           ),
-          CartItemModel(
-            id: 'cart_2',
-            food: allFoods[12],
-            quantity: 1,
-          ),
+          CartItemModel(id: 'cart_2', food: allFoods[12], quantity: 1),
         ],
         subtotal: 21.97,
         tax: 4.39,
@@ -319,32 +350,28 @@ class MockData {
         totalAmount: 29.36,
         status: OrderStatus.completed,
         createdAt: DateTime.now().subtract(const Duration(days: 2)),
-        estimatedDeliveryTime:
-            DateTime.now().subtract(const Duration(days: 2, hours: 1)),
+        estimatedDeliveryTime: DateTime.now().subtract(
+          const Duration(days: 2, hours: 1),
+        ),
         paymentMethod: 'Credit Card',
-        deliveryAddress: '123 Main Street, London',
+        deliveryAddress: '123 Sampaguita Street, Binan',
         specialInstructions: 'Leave at door',
       ),
       OrderModel(
         id: 'order_2',
         userId: userId,
-        items: [
-          CartItemModel(
-            id: 'cart_3',
-            food: allFoods[4],
-            quantity: 1,
-          ),
-        ],
+        items: [CartItemModel(id: 'cart_3', food: allFoods[4], quantity: 1)],
         subtotal: 11.99,
         tax: 2.40,
         deliveryFee: 2.50,
         totalAmount: 16.89,
         status: OrderStatus.completed,
         createdAt: DateTime.now().subtract(const Duration(hours: 6)),
-        estimatedDeliveryTime:
-            DateTime.now().subtract(const Duration(hours: 5)),
+        estimatedDeliveryTime: DateTime.now().subtract(
+          const Duration(hours: 5),
+        ),
         paymentMethod: 'Debit Card',
-        deliveryAddress: '123 Main Street, London',
+        deliveryAddress: '123 Sampaguita Street, Binan',
         specialInstructions: '',
       ),
     ];
@@ -417,7 +444,11 @@ class MockData {
   }
 
   static Future<UserModel> register(
-      String name, String email, String password, String phone) async {
+    String name,
+    String email,
+    String password,
+    String phone,
+  ) async {
     await Future.delayed(mockDelay);
     final newUser = UserModel(
       id: 'user_${DateTime.now().millisecondsSinceEpoch}',
